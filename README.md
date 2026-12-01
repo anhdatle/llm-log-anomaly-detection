@@ -4,6 +4,10 @@
 
 ConLog uses a local LLM to generate counterfactual training windows. Seven classical detectors use word and character TF-IDF features. The evaluator fits features and classifiers on training data, chooses a detector and decision threshold on real validation windows, and applies the chosen configuration to real test windows. Inference uses TF-IDF and the chosen classifier.
 
+## Method walkthrough
+
+![Animated walkthrough of log windowing, counterfactual augmentation, training and testing](./paper-710-counterfactual-method.gif)
+
 ## Set up
 
 Use Python 3.9 and install the pinned direct dependencies.
