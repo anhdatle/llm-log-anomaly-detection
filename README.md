@@ -1,5 +1,7 @@
 # Local LLM-Guided Counterfactual Augmentation for Low-Label Log Anomaly Detection
 
+[Published paper on Springer](https://doi.org/10.1007/978-981-92-8230-2_34) | [Data sources](DATA.md) | [How to cite](CITATION.md)
+
 ConLog uses a local LLM to generate counterfactual training windows. Seven classical detectors use word and character TF-IDF features. The evaluator fits features and classifiers on training data, chooses a detector and decision threshold on real validation windows, and applies the chosen configuration to real test windows. Inference uses TF-IDF and the chosen classifier.
 
 ## Set up
@@ -44,4 +46,4 @@ The scripts support new runs with the public data sources. Exact reproduction of
 
 ## Citation
 
-Use the Paper 710 citation in [CITATION.md](CITATION.md) and cite the relevant dataset providers. [Published paper](https://doi.org/10.1007/978-981-92-8230-2_34).
+Use the Paper 710 citation in [CITATION.md](CITATION.md) and cite the relevant dataset providers.

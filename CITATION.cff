@@ -6,7 +6,7 @@ type: software
 authors:
 - family-names: Le
   given-names: Dat
-repository-code: https://github.com/anhdatle/conlog-iconip2026
+repository-code: https://github.com/anhdatle/llm-log-anomaly-detection
 preferred-citation:
   type: conference-paper
   title: Local LLM-Guided Counterfactual Augmentation for Low-Label Log Anomaly Detection
