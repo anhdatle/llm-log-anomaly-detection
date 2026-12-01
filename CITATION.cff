@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: Cite the published paper and include a permalink to the revision of this
+  repository used.
+title: ConLog research code
+type: software
+authors:
+- family-names: Le
+  given-names: Dat
+repository-code: https://github.com/anhdatle/conlog-iconip2026
+preferred-citation:
+  type: conference-paper
+  title: Local LLM-Guided Counterfactual Augmentation for Low-Label Log Anomaly Detection
+  doi: 10.1007/978-981-92-8230-2_34
+  year: 2026
+  authors:
+  - family-names: Le
+    given-names: Dat
+  - family-names: Le
+    given-names: Anh Vu
+  - family-names: Rajasegarar
+    given-names: Sutharshan
+  - family-names: Nguyen
+    given-names: Thanh Thi
+  - family-names: Dang
+    given-names: Quang-Vinh
+  - family-names: Dinh
+    given-names: Minh Ngoc
+  - family-names: Angelova
+    given-names: Maia
+  - family-names: Luo
+    given-names: Wei
+  - family-names: Ngo
+    given-names: Thach
